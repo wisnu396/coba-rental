@@ -33,7 +33,7 @@ TOKEN = os.environ.get("TELEGRAM_TOKEN", "8525793742:AAE-mSDOBvozbHK3fdW5Om8N8Uc
 
 ADMIN_CHAT_ID = os.environ.get("ADMIN_CHAT_ID", "6621915564")  # Notif ke admin
 NAMA_RENTAL    = "Rental Kendaraan BALI RIDE"
-NOMOR_WA       = "6281234567890"
+NOMOR_WA       = "6281547622068"
 ALAMAT         = "Jl. Raya Kuta No. 88, Bali"
 JAM_OPERASIONAL = "24 Jam / 7 Hari"
 
